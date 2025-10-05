@@ -1,0 +1,22 @@
+body {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../../images/pic.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: rgb(236, 51, 51);
+
+
+
+
+}
+
+
+
+
+
